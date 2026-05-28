@@ -1,0 +1,223 @@
+2026-05-27T15:12:25.703+05:30  INFO 12780 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 12780 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T15:12:25.708+05:30  INFO 12780 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T15:12:27.886+05:30  INFO 12780 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T15:12:27.918+05:30  INFO 12780 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T15:12:27.919+05:30  INFO 12780 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T15:12:28.021+05:30  INFO 12780 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T15:12:28.021+05:30  INFO 12780 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2197 ms
+2026-05-27T15:12:28.656+05:30  INFO 12780 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T15:12:28.670+05:30  INFO 12780 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 3.77 seconds (process running for 4.617)
+2026-05-27T15:58:24.692+05:30  INFO 27744 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 27744 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T15:58:24.696+05:30  INFO 27744 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T15:58:26.758+05:30  INFO 27744 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T15:58:26.891+05:30  INFO 27744 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 118 ms. Found 2 JPA repository interfaces.
+2026-05-27T15:58:27.848+05:30  INFO 27744 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T15:58:27.877+05:30  INFO 27744 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T15:58:27.878+05:30  INFO 27744 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T15:58:27.994+05:30  INFO 27744 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T15:58:27.995+05:30  INFO 27744 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3199 ms
+2026-05-27T15:58:28.364+05:30  INFO 27744 --- [DockerBasics] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T15:58:28.508+05:30  INFO 27744 --- [DockerBasics] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-27T15:58:28.574+05:30  INFO 27744 --- [DockerBasics] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T15:58:29.092+05:30  INFO 27744 --- [DockerBasics] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T15:58:29.149+05:30  INFO 27744 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T15:58:30.701+05:30  INFO 27744 --- [DockerBasics] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@270f28cf
+2026-05-27T15:58:30.703+05:30  INFO 27744 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T15:58:30.799+05:30  WARN 27744 --- [DockerBasics] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T15:58:32.272+05:30  INFO 27744 --- [DockerBasics] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T15:58:34.432+05:30  INFO 27744 --- [DockerBasics] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T15:58:35.207+05:30  WARN 27744 --- [DockerBasics] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T15:58:35.867+05:30  INFO 27744 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T15:58:35.880+05:30  INFO 27744 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 11.96 seconds (process running for 14.705)
+2026-05-27T16:01:57.749+05:30  INFO 27744 --- [DockerBasics] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T16:01:57.754+05:30  INFO 27744 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T16:01:57.768+05:30  INFO 27744 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T16:02:18.764+05:30  INFO 6160 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 6160 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T16:02:18.773+05:30  INFO 6160 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T16:02:21.985+05:30  INFO 6160 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T16:02:22.235+05:30  INFO 6160 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 219 ms. Found 2 JPA repository interfaces.
+2026-05-27T16:02:24.138+05:30  INFO 6160 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T16:02:24.174+05:30  INFO 6160 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T16:02:24.175+05:30  INFO 6160 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T16:02:24.319+05:30  INFO 6160 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T16:02:24.320+05:30  INFO 6160 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5355 ms
+2026-05-27T16:02:24.713+05:30  INFO 6160 --- [DockerBasics] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T16:02:24.876+05:30  INFO 6160 --- [DockerBasics] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-27T16:02:24.985+05:30  INFO 6160 --- [DockerBasics] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T16:02:25.658+05:30  INFO 6160 --- [DockerBasics] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T16:02:25.716+05:30  INFO 6160 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T16:02:26.491+05:30  INFO 6160 --- [DockerBasics] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64f3991e
+2026-05-27T16:02:26.496+05:30  INFO 6160 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T16:02:26.592+05:30  WARN 6160 --- [DockerBasics] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T16:02:28.120+05:30  INFO 6160 --- [DockerBasics] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T16:02:28.221+05:30  INFO 6160 --- [DockerBasics] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T16:02:29.011+05:30  WARN 6160 --- [DockerBasics] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T16:02:29.730+05:30  INFO 6160 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T16:02:29.752+05:30  INFO 6160 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 12.698 seconds (process running for 28.101)
+2026-05-27T17:29:30.290+05:30  INFO 6160 --- [DockerBasics] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T17:29:30.295+05:30  INFO 6160 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T17:29:30.313+05:30  INFO 6160 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T17:29:51.776+05:30  INFO 22024 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 22024 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T17:29:51.785+05:30  INFO 22024 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T17:29:54.102+05:30  INFO 22024 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T17:29:54.355+05:30  INFO 22024 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 227 ms. Found 2 JPA repository interfaces.
+2026-05-27T17:29:56.752+05:30  INFO 22024 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T17:29:56.796+05:30  INFO 22024 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T17:29:56.797+05:30  INFO 22024 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T17:29:56.987+05:30  INFO 22024 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T17:29:56.988+05:30  INFO 22024 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5070 ms
+2026-05-27T17:29:57.500+05:30  INFO 22024 --- [DockerBasics] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T17:29:57.734+05:30  INFO 22024 --- [DockerBasics] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-27T17:29:57.873+05:30  INFO 22024 --- [DockerBasics] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T17:29:58.933+05:30  INFO 22024 --- [DockerBasics] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T17:29:59.015+05:30  INFO 22024 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T17:30:00.129+05:30  INFO 22024 --- [DockerBasics] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e38e254
+2026-05-27T17:30:00.138+05:30  INFO 22024 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T17:30:00.339+05:30  WARN 22024 --- [DockerBasics] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T17:30:02.592+05:30  INFO 22024 --- [DockerBasics] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T17:30:02.723+05:30  INFO 22024 --- [DockerBasics] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T17:30:03.641+05:30  WARN 22024 --- [DockerBasics] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T17:30:04.432+05:30  INFO 22024 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T17:30:04.448+05:30  INFO 22024 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 14.407 seconds (process running for 28.732)
+2026-05-27T17:30:30.864+05:30  INFO 22024 --- [DockerBasics] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T17:30:30.865+05:30  INFO 22024 --- [DockerBasics] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T17:30:30.867+05:30  INFO 22024 --- [DockerBasics] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-27T17:30:31.203+05:30  INFO 22024 --- [DockerBasics] [http-nio-8080-exec-2] com.docker.basics.src.ChatController     : Creating new session request for user: sonu
+2026-05-27T17:30:35.610+05:30  INFO 22024 --- [DockerBasics] [http-nio-8080-exec-2] com.docker.basics.src.ChatServiceImpl    : Created chat Session-ID: 1 for user: sonu
+2026-05-27T17:30:35.612+05:30  INFO 22024 --- [DockerBasics] [http-nio-8080-exec-2] com.docker.basics.src.ChatController     : Session created successfully with ID: 1
+2026-05-27T17:30:45.198+05:30  INFO 22024 --- [DockerBasics] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T17:30:45.203+05:30  INFO 22024 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T17:30:45.230+05:30  INFO 22024 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T18:02:03.361+05:30  INFO 20248 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 20248 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T18:02:03.369+05:30  INFO 20248 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T18:02:08.224+05:30  INFO 20248 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T18:02:08.627+05:30  INFO 20248 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 349 ms. Found 2 JPA repository interfaces.
+2026-05-27T18:02:11.458+05:30  INFO 20248 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T18:02:11.510+05:30  INFO 20248 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T18:02:11.511+05:30  INFO 20248 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T18:02:11.748+05:30  INFO 20248 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T18:02:11.749+05:30  INFO 20248 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 8226 ms
+2026-05-27T18:02:12.306+05:30  INFO 20248 --- [DockerBasics] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T18:02:12.586+05:30  INFO 20248 --- [DockerBasics] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-27T18:02:12.724+05:30  INFO 20248 --- [DockerBasics] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T18:02:14.024+05:30  INFO 20248 --- [DockerBasics] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T18:02:14.136+05:30  INFO 20248 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T18:02:15.905+05:30  INFO 20248 --- [DockerBasics] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@21a5b599
+2026-05-27T18:02:15.914+05:30  INFO 20248 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T18:02:16.161+05:30  WARN 20248 --- [DockerBasics] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T18:02:19.826+05:30  INFO 20248 --- [DockerBasics] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T18:02:20.102+05:30  INFO 20248 --- [DockerBasics] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:02:22.003+05:30  WARN 20248 --- [DockerBasics] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T18:02:24.031+05:30  INFO 20248 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T18:02:24.065+05:30  INFO 20248 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 22.013 seconds (process running for 27.919)
+2026-05-27T18:02:55.944+05:30  INFO 20248 --- [DockerBasics] [http-nio-8080-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T18:02:55.945+05:30  INFO 20248 --- [DockerBasics] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T18:02:55.948+05:30  INFO 20248 --- [DockerBasics] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-27T18:03:34.598+05:30  INFO 20248 --- [DockerBasics] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:03:34.605+05:30  INFO 20248 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T18:03:34.645+05:30  INFO 20248 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T18:07:31.468+05:30  INFO 14612 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 14612 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T18:07:31.480+05:30  INFO 14612 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T18:07:34.213+05:30  INFO 14612 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T18:07:34.546+05:30  INFO 14612 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 294 ms. Found 2 JPA repository interfaces.
+2026-05-27T18:07:37.553+05:30  INFO 14612 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T18:07:37.612+05:30  INFO 14612 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T18:07:37.613+05:30  INFO 14612 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T18:07:37.927+05:30  INFO 14612 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T18:07:37.928+05:30  INFO 14612 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6260 ms
+2026-05-27T18:07:38.833+05:30  INFO 14612 --- [DockerBasics] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T18:07:39.226+05:30  INFO 14612 --- [DockerBasics] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-27T18:07:39.405+05:30  INFO 14612 --- [DockerBasics] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T18:07:40.740+05:30  INFO 14612 --- [DockerBasics] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T18:07:40.875+05:30  INFO 14612 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T18:07:42.526+05:30  INFO 14612 --- [DockerBasics] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@42d174ad
+2026-05-27T18:07:42.535+05:30  INFO 14612 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T18:07:42.799+05:30  WARN 14612 --- [DockerBasics] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T18:07:45.826+05:30  INFO 14612 --- [DockerBasics] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T18:07:46.014+05:30  INFO 14612 --- [DockerBasics] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:07:47.489+05:30  WARN 14612 --- [DockerBasics] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T18:07:48.700+05:30  WARN 14612 --- [DockerBasics] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 8c674333-8506-4be5-bf7e-d3735a74a99a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-27T18:07:48.762+05:30  INFO 14612 --- [DockerBasics] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-27T18:07:49.167+05:30  INFO 14612 --- [DockerBasics] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@157a2c86, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5b9c74a, org.springframework.security.web.context.SecurityContextHolderFilter@3c89fdd8, org.springframework.security.web.header.HeaderWriterFilter@1fa8a4f7, org.springframework.web.filter.CorsFilter@5b395ee, org.springframework.security.web.csrf.CsrfFilter@2f1b8770, org.springframework.security.web.authentication.logout.LogoutFilter@7d816d32, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6fe55fcf, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@6a2b6031, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@24facb47, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@1f41f259, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3e79473d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5d1d05ff, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6020cd42, org.springframework.security.web.access.ExceptionTranslationFilter@285b63eb, org.springframework.security.web.access.intercept.AuthorizationFilter@7a4199e5]
+2026-05-27T18:07:49.437+05:30  INFO 14612 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T18:07:49.467+05:30  INFO 14612 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 19.157 seconds (process running for 19.95)
+2026-05-27T18:09:22.883+05:30  INFO 14612 --- [DockerBasics] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:09:22.887+05:30  INFO 14612 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T18:09:22.900+05:30  INFO 14612 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T18:10:46.664+05:30  INFO 1264 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 1264 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T18:10:46.668+05:30  INFO 1264 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T18:10:48.085+05:30  INFO 1264 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T18:10:48.201+05:30  INFO 1264 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 103 ms. Found 2 JPA repository interfaces.
+2026-05-27T18:10:49.325+05:30  INFO 1264 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T18:10:49.353+05:30  INFO 1264 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T18:10:49.354+05:30  INFO 1264 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T18:10:49.489+05:30  INFO 1264 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T18:10:49.490+05:30  INFO 1264 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2753 ms
+2026-05-27T18:10:50.035+05:30  INFO 1264 --- [DockerBasics] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T18:10:50.215+05:30  INFO 1264 --- [DockerBasics] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-27T18:10:50.368+05:30  INFO 1264 --- [DockerBasics] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T18:10:51.140+05:30  INFO 1264 --- [DockerBasics] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T18:10:51.232+05:30  INFO 1264 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T18:10:52.209+05:30  INFO 1264 --- [DockerBasics] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c31e410
+2026-05-27T18:10:52.216+05:30  INFO 1264 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T18:10:52.328+05:30  WARN 1264 --- [DockerBasics] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T18:10:54.208+05:30  INFO 1264 --- [DockerBasics] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T18:10:54.316+05:30  INFO 1264 --- [DockerBasics] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:10:55.472+05:30  WARN 1264 --- [DockerBasics] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T18:10:56.514+05:30  WARN 1264 --- [DockerBasics] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 07077b7f-9d22-47b2-8f68-4d235bc729d8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-27T18:10:56.575+05:30  INFO 1264 --- [DockerBasics] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-27T18:10:56.976+05:30  INFO 1264 --- [DockerBasics] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1e5921ec, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@309b6768, org.springframework.security.web.context.SecurityContextHolderFilter@74fd5fb0, org.springframework.security.web.header.HeaderWriterFilter@a904e64, org.springframework.web.filter.CorsFilter@333e01c6, org.springframework.security.web.csrf.CsrfFilter@69b436a7, org.springframework.security.web.authentication.logout.LogoutFilter@2c3d1214, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@308d8de8, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@240c626d, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@4f70b659, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@322399e6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4f96e484, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@22db12f6, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@18f1a81a, org.springframework.security.web.access.ExceptionTranslationFilter@571b4bf6, org.springframework.security.web.access.intercept.AuthorizationFilter@4400026]
+2026-05-27T18:10:57.195+05:30  INFO 1264 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T18:10:57.227+05:30  INFO 1264 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 11.135 seconds (process running for 13.931)
+2026-05-27T18:11:05.398+05:30  INFO 1264 --- [DockerBasics] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T18:11:05.399+05:30  INFO 1264 --- [DockerBasics] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T18:11:05.403+05:30  INFO 1264 --- [DockerBasics] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-27T18:12:48.938+05:30  INFO 1264 --- [DockerBasics] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:12:48.941+05:30  INFO 1264 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T18:12:48.951+05:30  INFO 1264 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T18:12:54.888+05:30  INFO 13776 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Starting DockerBasicsApplication using Java 21.0.2 with PID 13776 (C:\Users\sonumangal\Downloads\Docker Training\DockerBasics\target\classes started by sonumangal in C:\Users\sonumangal\Downloads\Docker Training\DockerBasics)
+2026-05-27T18:12:54.890+05:30  INFO 13776 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T18:12:55.713+05:30  INFO 13776 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T18:12:55.800+05:30  INFO 13776 --- [DockerBasics] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 77 ms. Found 2 JPA repository interfaces.
+2026-05-27T18:12:56.703+05:30  INFO 13776 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T18:12:56.726+05:30  INFO 13776 --- [DockerBasics] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T18:12:56.726+05:30  INFO 13776 --- [DockerBasics] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-05-27T18:12:56.864+05:30  INFO 13776 --- [DockerBasics] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T18:12:56.864+05:30  INFO 13776 --- [DockerBasics] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1904 ms
+2026-05-27T18:12:57.313+05:30  INFO 13776 --- [DockerBasics] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T18:12:57.465+05:30  INFO 13776 --- [DockerBasics] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-05-27T18:12:57.569+05:30  INFO 13776 --- [DockerBasics] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T18:12:58.185+05:30  INFO 13776 --- [DockerBasics] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T18:12:58.247+05:30  INFO 13776 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T18:12:58.947+05:30  INFO 13776 --- [DockerBasics] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@62b786dc
+2026-05-27T18:12:58.953+05:30  INFO 13776 --- [DockerBasics] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T18:12:59.056+05:30  WARN 13776 --- [DockerBasics] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T18:13:00.590+05:30  INFO 13776 --- [DockerBasics] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T18:13:00.672+05:30  INFO 13776 --- [DockerBasics] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:13:01.631+05:30  WARN 13776 --- [DockerBasics] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T18:13:02.494+05:30  WARN 13776 --- [DockerBasics] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 210808fd-bc39-4a62-8326-bd1124bc2d7a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-27T18:13:02.538+05:30  INFO 13776 --- [DockerBasics] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-27T18:13:02.805+05:30  INFO 13776 --- [DockerBasics] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@333e01c6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4f70b659, org.springframework.security.web.context.SecurityContextHolderFilter@4f96e484, org.springframework.security.web.header.HeaderWriterFilter@2f1b8770, org.springframework.web.filter.CorsFilter@18f1a81a, org.springframework.security.web.csrf.CsrfFilter@1d2aa638, org.springframework.security.web.authentication.logout.LogoutFilter@7d018c58, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6c37c36, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@c8d20bb, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@73ba3c4b, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@36e95b7b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@22db12f6, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@10acfe30, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@304933cb, org.springframework.security.web.access.ExceptionTranslationFilter@a904e64, org.springframework.security.web.access.intercept.AuthorizationFilter@7c08461b]
+2026-05-27T18:13:02.956+05:30  INFO 13776 --- [DockerBasics] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T18:13:02.975+05:30  INFO 13776 --- [DockerBasics] [main] c.docker.basics.DockerBasicsApplication  : Started DockerBasicsApplication in 8.622 seconds (process running for 9.206)
+2026-05-27T18:13:07.792+05:30  INFO 13776 --- [DockerBasics] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T18:13:07.793+05:30  INFO 13776 --- [DockerBasics] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T18:13:07.796+05:30  INFO 13776 --- [DockerBasics] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-27T18:23:34.444+05:30  INFO 13776 --- [DockerBasics] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T18:23:34.447+05:30  INFO 13776 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T18:23:34.465+05:30  INFO 13776 --- [DockerBasics] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
